@@ -2,6 +2,8 @@
 
 return [
     'id' => 'ID',
+    'home' => 'Inicio',
+    'about' => 'Acerca de',
     'yes' => 'Si',
     'no' => 'No',
     'with' => 'Con',

@@ -2,6 +2,8 @@
 
 return [
     'id' => 'ID',
+    'home' => 'Home',
+    'about' => 'About',
     'yes' => 'Yes',
     'no' => 'No',
     'with' => 'With',
